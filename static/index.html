@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Sajilo Wallet prototype — open this file in a browser. Styles: style.css · Logic: app.js -->
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Sajilo">
+<meta name="theme-color" content="#F7F9FC">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEIElEQVR4Xu3dTW4TWRiG0UqbCfMWWQlbIGtAYhWZ9Qp6lk2AxBqyBlaC1PMeWeqBJXeIYuOv6t7v/tQ5YkZs7KrHrys/CncfPn1d4C1/OCxcIg7EQZzlwHIQZzmwHMRZDiwHcZYDy0Gc5cByEGc5sBzEWQ4sB3GWA8tBnOXAchBnObAcxFkOLAdxlgPLQZzlwHIQZznWOD4e1txsNO9Ge8At7aSJM3H8xt6CeMnbytuOj4fTnwt//zqaKRuyHP+LnuDoxw9HHPOf49V2GkeNF/3x8XB4Oq4+Ex3aVxw1mpjY/HEIYrVp49DEdlPF0TyIyS47Zogjp4nzxWbOP9eDUePIOUOTffYRNVgcmsg0QBxjBTHTZUe/cXTbxOHpmPPYmusrjpyDvvMridv1FUdVmoiaPI4mQUxz2dHXz3OUOpeHp+PpT/S1cqN699yVeZZjJycs0/BxaKKeIePoP4g5Ljv6uuZYlmsnvvaVREj/gW7X+3Ls4Rx0q9M4NNGD7t5Wrr+zDCTnq71V9RjHKKaft+7eVn4+fxkljmVZ/nz+/vLR/vPw+ZcH/xB+KvcP38K3qaaXOMZq4loQ25yPQw+V3DX/v+zHzSJB20RaxiGLG7VKpNkFqTJu1+pYtYmj1bMdV5Mj1iCOJs9zAvnHLTuO/Gc4k+SjlxpH8nObUuYxzIsj81nNLe1I5sXBcJLiSIt9J3KOZ1IcjCgjjpzM9ybhqGbEwaDEwUXV40hYv92qfWyrx8G4xEG7txXGVf3HBD/+9e+4R2fnvK3gbYU4y4HlIM5yYDmIsxxYDuIsB5aDOMuB5SCu+jfefvz9Pv6ouNV9/PfD3M7bCt5WiLMcWA7iLAeWg7jqn8ru3KtfVHry+teV9koctbyZxcnpr/pPRBzlXcnipf4TcUFa2I1lnEU/PpM4Slp3ptfdKoE4itlyjrfcth5xcJE4ytj+0t9+D8WJA8tRU6kXfan7KcVyYDmIsxxYDuIsB5aDOMtRQKlvvpe6n1LEgbeVyra/6LffQ3GWA8tR35aX/pbb1mM5Slp3jtfdKoE4Coue6ejHZ/IDxuWdzvdvv8XacxYn4qjlSiL9ZyGODKN08CbXHLT7VPb+4ZvDX0ntY2s5aLccjCtjOWqv3z4lHNWMOBhUUhwJme9KzvFMioMR5cWRE/sepB3JvDiWJe9ZTSytjGXJjUMfG2WW0SAOfayWXEabOPSxQn4ZzeLQR0iTMpZlufvw6WvogRb38/lL8fucRqssTtrHcSKRV9pm0VccZzuvpIcmznpZDjqU+kUwxiIOLhIH4iDOcmA5iLMcWA7iLAeWgzjLgeUgznJgOYizHFgO4iwHloM4y4HlIM5yYDmIsxxYDuIsB5aDOMuB5SDOcmA5iLMcWA7iLAeWgzjLgeUgznJgOYj7DxUO7eQvsKbdAAAAAElFTkSuQmCC">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEIElEQVR4Xu3dTW4TWRiG0UqbCfMWWQlbIGtAYhWZ9Qp6lk2AxBqyBlaC1PMeWeqBJXeIYuOv6t7v/tQ5YkZs7KrHrys/CncfPn1d4C1/OCxcIg7EQZzlwHIQZzmwHMRZDiwHcZYDy0Gc5cByEGc5sBzEWQ4sB3GWA8tBnOXAchBnObAcxFkOLAdxlgPLQZzlwHIQZznWOD4e1txsNO9Ge8At7aSJM3H8xt6CeMnbytuOj4fTnwt//zqaKRuyHP+LnuDoxw9HHPOf49V2GkeNF/3x8XB4Oq4+Ex3aVxw1mpjY/HEIYrVp49DEdlPF0TyIyS47Zogjp4nzxWbOP9eDUePIOUOTffYRNVgcmsg0QBxjBTHTZUe/cXTbxOHpmPPYmusrjpyDvvMridv1FUdVmoiaPI4mQUxz2dHXz3OUOpeHp+PpT/S1cqN699yVeZZjJycs0/BxaKKeIePoP4g5Ljv6uuZYlmsnvvaVREj/gW7X+3Ls4Rx0q9M4NNGD7t5Wrr+zDCTnq71V9RjHKKaft+7eVn4+fxkljmVZ/nz+/vLR/vPw+ZcH/xB+KvcP38K3qaaXOMZq4loQ25yPQw+V3DX/v+zHzSJB20RaxiGLG7VKpNkFqTJu1+pYtYmj1bMdV5Mj1iCOJs9zAvnHLTuO/Gc4k+SjlxpH8nObUuYxzIsj81nNLe1I5sXBcJLiSIt9J3KOZ1IcjCgjjpzM9ybhqGbEwaDEwUXV40hYv92qfWyrx8G4xEG7txXGVf3HBD/+9e+4R2fnvK3gbYU4y4HlIM5yYDmIsxxYDuIsB5aDOMuB5SCu+jfefvz9Pv6ouNV9/PfD3M7bCt5WiLMcWA7iLAeWg7jqn8ru3KtfVHry+teV9koctbyZxcnpr/pPRBzlXcnipf4TcUFa2I1lnEU/PpM4Slp3ptfdKoE4itlyjrfcth5xcJE4ytj+0t9+D8WJA8tRU6kXfan7KcVyYDmIsxxYDuIsB5aDOMtRQKlvvpe6n1LEgbeVyra/6LffQ3GWA8tR35aX/pbb1mM5Slp3jtfdKoE4Coue6ejHZ/IDxuWdzvdvv8XacxYn4qjlSiL9ZyGODKN08CbXHLT7VPb+4ZvDX0ntY2s5aLccjCtjOWqv3z4lHNWMOBhUUhwJme9KzvFMioMR5cWRE/sepB3JvDiWJe9ZTSytjGXJjUMfG2WW0SAOfayWXEabOPSxQn4ZzeLQR0iTMpZlufvw6WvogRb38/lL8fucRqssTtrHcSKRV9pm0VccZzuvpIcmznpZDjqU+kUwxiIOLhIH4iDOcmA5iLMcWA7iLAeWgzjLgeUgznJgOYizHFgO4iwHloM4y4HlIM5yYDmIsxxYDuIsB5aDOMuB5SDOcmA5iLMcWA7iLAeWgzjLgeUgznJgOYj7DxUO7eQvsKbdAAAAAElFTkSuQmCC">
+<title>Sajilo Wallet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+  <div class="device" role="application" aria-label="Sajilo Wallet app"><div id="app"></div></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
